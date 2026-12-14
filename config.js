@@ -12,11 +12,14 @@ window.VOTACAO_CONFIG = {
 
   // Lista de opções disponíveis para votação (seleção única)
   opcoes: [
-    'Ana Clara',
-    'Beatriz Silva',
-    'Carlos Eduardo',
-    'Daniela Souza',
-    'Eduardo Lima',
+    'Vó Aildes',
+    'Tia Beth',
+    'Josi',
+    'Robert de Niro',
+    'Kakau Palestra',
+    'Tio Du Palestra',
+    'Miguelitos',
+    'Vito Corleone',
   ],
 
   // Mensagem exata enviada por e-mail e exibida na confirmação
