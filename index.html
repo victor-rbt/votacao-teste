@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Votação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="titulo">
+      <header class="card-header">
+        <span id="badge" class="badge">Votação aberta</span>
+        <h1 id="titulo" class="title">Escolha o nome</h1>
+        <p id="subtitulo" class="subtitle">Selecione apenas uma opção abaixo e clique em confirmar.</p>
+      </header>
+
+      <form id="form-votacao" class="vote-form" novalidate>
+        <fieldset class="options-fieldset">
+          <legend class="sr-only">Opções de nomes para votação</legend>
+          <div id="lista-opcoes" class="options-list"></div>
+        </fieldset>
+
+        <!-- Honeypot anti-spam -->
+        <input
+          type="checkbox"
+          name="botcheck"
+          class="honeypot"
+          tabindex="-1"
+          autocomplete="off"
+          aria-hidden="true"
+        >
+
+        <div id="feedback" class="feedback" role="alert" aria-live="polite" hidden></div>
+
+        <button id="btn-enviar" type="submit" class="btn-primary" disabled>
+          <span class="btn-spinner" aria-hidden="true"></span>
+          <span class="btn-text">Confirmar voto</span>
+        </button>
+      </form>
+
+      <section id="tela-confirmacao" class="confirmation" hidden aria-live="polite">
+        <div class="confirmation-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h2 id="confirmacao-titulo" class="confirmation-title" tabindex="-1">Voto registrado</h2>
+        <p id="mensagem-confirmada" class="confirmation-message"></p>
+        <p class="confirmation-note">A confirmação foi enviada com sucesso.</p>
+        <button id="btn-novamente" type="button" class="btn-secondary">Votar novamente</button>
+      </section>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
