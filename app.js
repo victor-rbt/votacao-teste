@@ -38,7 +38,7 @@
   }
 
   function formatButtonLabel(nome) {
-    return nome ? `Confirmar "${nome}"` : 'Confirmar voto';
+    return nome ? `Confirmar "${nome}"` : 'Confirmar';
   }
 
   function getSelectedName() {
@@ -216,7 +216,7 @@
     formEl.reset();
     clearFeedback();
     btnEnviarEl.disabled = true;
-    btnTextEl.textContent = 'Confirmar voto';
+    btnTextEl.textContent = 'Confirmar';
     telaConfirmacaoEl.hidden = true;
     formEl.hidden = false;
   }

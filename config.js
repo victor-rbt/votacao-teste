@@ -8,7 +8,7 @@ window.VOTACAO_CONFIG = {
 
   // Título e subtítulo da página
   titulo: 'Escolha o nome',
-  subtitulo: 'Selecione apenas uma opção abaixo e clique em confirmar.',
+  subtitulo: 'Selecione apenas uma opção abaixo.',
 
   // Lista de opções disponíveis para votação (seleção única)
   opcoes: [
